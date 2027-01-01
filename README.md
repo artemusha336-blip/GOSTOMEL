@@ -1,2 +1,28 @@
 # GOSTOMEL
-Realistic tactical military FPS with bodycam mechanics
+
+**Тактический шутер от первого лица · Alpha 0.1.0 · Windows x64 · Бесплатно**
+
+[Скачать игру · ZIP, 279 МБ](https://github.com/artemusha336-blip/GOSTOMEL/releases/download/v0.1.0/GOSTOMEL-Windows-x64.zip)  |  [Страница релиза](https://github.com/artemusha336-blip/GOSTOMEL/releases/tag/v0.1.0)  |  [Дневник разработки](https://t.me/gostomel_game)
+
+![Отряд на подходе к аэродрому](screenshots/01-squad.png)
+
+Выбери погоду и снаряжение, высадись с отрядом и доберись до аэродрома. Можно пройти короткий маршрут через три сектора или полный через семь. Прикажи отряду держать позицию, пока перевязываешь рану. После выполнения задачи доберись до зелёного дыма и дождись эвакуации.
+
+| Высадка | Бой под дождём |
+|---|---|
+| ![Вертолёт](screenshots/02-helicopter.png) | ![Дождь](screenshots/03-rain.png) |
+| ![Брифинг](screenshots/04-briefing.png) | ![Снаряжение](screenshots/06-loadout.png) |
+
+## Запуск
+
+1. Скачай **GOSTOMEL-Windows-x64.zip** из раздела [Releases](https://github.com/artemusha336-blip/GOSTOMEL/releases/tag/v0.1.0).
+2. Распакуй архив целиком. Оставь `gostomel.exe` и `gostomel.pck` в одной папке.
+3. Запусти `gostomel.exe`. Godot устанавливать не нужно.
+
+**Tab** — карта · **Q** — удерживать позицию или следовать · **F** — перевязка · **E** — взаимодействие · **B** — эффект камеры.
+
+[Все клавиши](Controls-RU.txt) · [Авторы моделей и карты](Credits.txt) · [SHA-256 архива](SHA256SUMS.txt)
+
+Игра создана с помощью ИИ. В альфа-версии возможны ошибки. Если нашёл баг, [создай отчёт](https://github.com/artemusha336-blip/GOSTOMEL/issues/new) с названием сектора, описанием ситуации и скриншотом. Для проблем с FPS укажи видеокарту и разрешение экрана.
+
+Скриншоты сняты в движке игры. Для демонстрации использовались подготовленные сцены и постановочные игровые события.
