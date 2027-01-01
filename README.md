@@ -4,14 +4,14 @@
 
 [Скачать игру · ZIP, 279 МБ](https://github.com/artemusha336-blip/GOSTOMEL/releases/download/v0.1.0/GOSTOMEL-Windows-x64.zip)  |  [Страница релиза](https://github.com/artemusha336-blip/GOSTOMEL/releases/tag/v0.1.0)  |  [Дневник разработки](https://t.me/gostomel_game)
 
-![Отряд на подходе к аэродрому](screenshots/01-squad.png)
+![Отряд](01-squad.png)
 
 Выбери погоду и снаряжение, высадись с отрядом и доберись до аэродрома. Можно пройти короткий маршрут через три сектора или полный через семь. Прикажи отряду держать позицию, пока перевязываешь рану. После выполнения задачи доберись до зелёного дыма и дождись эвакуации.
 
 | Высадка | Бой под дождём |
 |---|---|
-| ![Вертолёт](screenshots/02-helicopter.png) | ![Дождь](screenshots/03-rain.png) |
-| ![Брифинг](screenshots/04-briefing.png) | ![Снаряжение](screenshots/06-loadout.png) |
+| ![Вертолёт](02-helicopter.png) | ![Дождь](03-rain.png) |
+| ![Брифинг](04-briefing.png) | ![Снаряжение](06-loadout.png) |
 
 ## Запуск
 
