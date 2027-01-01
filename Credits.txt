@@ -1,0 +1,34 @@
+Model Information:
+* title:	Russian Soldier
+* source:	https://sketchfab.com/3d-models/russian-soldier-e9aa211b67264dc086af1d2f4d4e3d84
+* author:	doctortex (https://sketchfab.com/doctortex)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Russian Soldier" (https://sketchfab.com/3d-models/russian-soldier-e9aa211b67264dc086af1d2f4d4e3d84) by doctortex (https://sketchfab.com/doctortex) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Model Information:
+* title:	Soldier
+* source:	https://sketchfab.com/3d-models/soldier-2efdbacef9ca4d45846e16bebba05e03
+* author:	doctortex (https://sketchfab.com/doctortex)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Soldier" (https://sketchfab.com/3d-models/soldier-2efdbacef9ca4d45846e16bebba05e03) by doctortex (https://sketchfab.com/doctortex) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+В игре обе модели адаптированы под другой скелет. Изменены кисти, экипировка, материалы и текстуры. Добавлены повязки и анимация.
+
+Карта вступительного брифинга
+Географические данные © OpenStreetMap contributors, ODbL 1.0
+https://www.openstreetmap.org/copyright
+Векторная основа OpenFreeMap, © OpenMapTiles
+https://openfreemap.org/ и https://openmaptiles.org/
+Высоты Terrain Tiles, Mapzen, Tilezen, AWS Open Data
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Получено 01.01.2027. Стилизация, горизонтали и красные пометки созданы для игры. Положение игровых целей условное.
